@@ -36,15 +36,15 @@
 ## Recent activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [ericerkz/kept](https://github.com/ericerkz/kept)
-2. ⭐ Starred [DefGuard/defguard](https://github.com/DefGuard/defguard)
-3. ⭐ Starred [Frameleaf/frameleaf-app](https://github.com/Frameleaf/frameleaf-app)
-4. ⭐ Starred [bureaucatorg/bureaucat](https://github.com/bureaucatorg/bureaucat)
-5. ⬆️ Pushed undefined commit(s) to [Descent098/AndroidAPS](https://github.com/Descent098/AndroidAPS)
+1. ⭐ Starred [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound)
+2. ⭐ Starred [eisenzopf/rvoip](https://github.com/eisenzopf/rvoip)
+3. ⭐ Starred [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)
+4. ⬆️ Pushed undefined commit(s) to [Descent098/tech](https://github.com/Descent098/tech)
+5. ⬆️ Pushed undefined commit(s) to [Descent098/tech](https://github.com/Descent098/tech)
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, November 24th, 2026, 6:52:44 AM
+Last Updated: Tuesday, December 1st, 2026, 11:39:08 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!-- TODO: Add contact section here -->
