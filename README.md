@@ -36,15 +36,15 @@
 ## Recent activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound)
-2. ⭐ Starred [eisenzopf/rvoip](https://github.com/eisenzopf/rvoip)
-3. ⭐ Starred [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)
-4. ⬆️ Pushed undefined commit(s) to [Descent098/tech](https://github.com/Descent098/tech)
-5. ⬆️ Pushed undefined commit(s) to [Descent098/tech](https://github.com/Descent098/tech)
+1. ⭐ Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
+2. ⭐ Starred [iceboerg00/larp-amd](https://github.com/iceboerg00/larp-amd)
+3. ⭐ Starred [pantafive/embisto](https://github.com/pantafive/embisto)
+4. ⭐ Starred [dexgamedev/wikindie](https://github.com/dexgamedev/wikindie)
+5. ⭐ Starred [itsmeares/staaash](https://github.com/itsmeares/staaash)
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 1st, 2026, 11:39:08 AM
+Last Updated: Tuesday, December 8th, 2026, 8:04:55 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!-- TODO: Add contact section here -->
